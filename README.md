@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Lebyy/whycache/main/assets/whycache.svg" width="148" alt="WhyCache logo">
+  <img src="assets/banner.svg" width="100%" alt="WhyCache banner: compare two Turborepo runs and see which task invalidated the cache">
 </p>
 
 <h1 align="center">WhyCache</h1>
@@ -13,15 +13,15 @@
   <a href="https://github.com/Lebyy/whycache/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Lebyy/whycache/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://github.com/Lebyy/whycache/actions/workflows/codeql.yml"><img alt="CodeQL" src="https://github.com/Lebyy/whycache/actions/workflows/codeql.yml/badge.svg"></a>
   <a href="https://github.com/Lebyy/whycache/actions/workflows/audit.yml"><img alt="RustSec" src="https://github.com/Lebyy/whycache/actions/workflows/audit.yml/badge.svg"></a>
-  <a href="https://crates.io/crates/whycache"><img alt="crates.io" src="https://img.shields.io/crates/v/whycache.svg"></a>
-  <a href="https://www.npmjs.com/package/whycache"><img alt="npm" src="https://img.shields.io/npm/v/whycache.svg"></a>
+  <a href="https://crates.io/crates/whycache/"><img alt="crates.io" src="https://img.shields.io/crates/v/whycache.svg"></a>
+  <a href="https://registry.npmjs.org/whycache"><img alt="npm" src="https://img.shields.io/npm/v/whycache.svg"></a>
   <img alt="Rust 1.85 or newer" src="https://img.shields.io/badge/rust-1.85%2B-f74c00.svg">
   <a href="https://github.com/Lebyy/whycache/blob/main/LICENSE-MIT"><img alt="License" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-2563eb.svg"></a>
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/whycache">npm</a> ·
-  <a href="https://crates.io/crates/whycache">crates.io</a> ·
+  <a href="https://registry.npmjs.org/whycache">npm registry</a> ·
+  <a href="https://crates.io/crates/whycache/">crates.io</a> ·
   <a href="https://github.com/Lebyy/whycache/releases">release binaries</a> ·
   <a href="https://github.com/Lebyy/whycache/issues">issues</a>
 </p>
@@ -105,6 +105,10 @@ WhyCache requires Rust 1.85 or newer when building from source.
 | Windows | x86-64 | `whycache-windows-x64` | `win32-x64` |
 
 ## ⚡ Quick start
+
+<p align="center">
+  <img src="assets/flow.svg" width="100%" alt="Workflow: save a baseline Turborepo summary, save a later miss summary, run WhyCache to compare evidence, and read a terminal, JSON, or Markdown report.">
+</p>
 
 ### Compare saved Turborepo runs
 
@@ -339,7 +343,7 @@ tests/fixtures/         Sanitized real Turbo schemas and deterministic scenarios
 tests/golden/           Exact human, JSON, and Markdown output contracts
 npm/                    Cross-platform native npm packages and launcher
 .github/workflows/      CI, CodeQL, RustSec, canary, and release automation
-assets/                 Logo, real terminal capture, and architecture artwork
+assets/                 Banner, logo, terminal capture, architecture, and workflow artwork
 docs/                   Architecture, JSON contract, and release procedure
 ```
 

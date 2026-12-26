@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="240" viewBox="0 0 1080 240" role="img" aria-labelledby="title desc">
+  <title id="title">WhyCache workflow</title>
+  <desc id="desc">Save a baseline Turborepo summary, save a later miss summary, run WhyCache to compare evidence, and read a terminal, JSON, or Markdown report.</desc>
+  <rect width="1080" height="240" rx="22" fill="#0b1220"/>
+  <rect x="1" y="1" width="1078" height="238" rx="21" fill="none" stroke="#94a3b8" stroke-opacity="0.32" stroke-width="2"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <g transform="translate(38 54)"><rect width="225" height="132" rx="18" fill="#111c35" stroke="#f59e0b" stroke-opacity="0.55"/><text x="18" y="36" fill="#f8fafc" font-size="17" font-weight="700">Baseline run</text><text x="18" y="66" fill="#cbd5e1" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">turbo run build --summarize</text><text x="18" y="88" fill="#94a3b8" font-size="12">saved summary</text></g>
+    <path d="M270 120 H289" stroke="#f59e0b" stroke-width="2.5"/><path d="M283 113 L290 120 L283 127" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+    <g transform="translate(297 54)"><rect width="225" height="132" rx="18" fill="#111c35" stroke="#f59e0b" stroke-opacity="0.55"/><text x="18" y="36" fill="#f8fafc" font-size="17" font-weight="700">Later miss</text><text x="18" y="66" fill="#cbd5e1" font-size="13">current summary</text><text x="18" y="88" fill="#94a3b8" font-size="12">task hash changed</text></g>
+    <path d="M529 120 H548" stroke="#f59e0b" stroke-width="2.5"/><path d="M542 113 L549 120 L542 127" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+    <g transform="translate(556 54)"><rect width="225" height="132" rx="18" fill="#111c35" stroke="#fb923c" stroke-opacity="0.6"/><text x="18" y="36" fill="#f8fafc" font-size="17" font-weight="700">Compare</text><text x="18" y="66" fill="#cbd5e1" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">whycache web#build</text><text x="18" y="88" fill="#94a3b8" font-size="12">rank the evidence</text></g>
+    <path d="M788 120 H807" stroke="#f59e0b" stroke-width="2.5"/><path d="M801 113 L808 120 L801 127" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+    <g transform="translate(815 54)"><rect width="225" height="132" rx="18" fill="#111c35" stroke="#86efac" stroke-opacity="0.6"/><text x="18" y="36" fill="#f8fafc" font-size="17" font-weight="700">Report</text><text x="18" y="66" fill="#cbd5e1" font-size="13">terminal · JSON</text><text x="18" y="88" fill="#94a3b8" font-size="12">Markdown</text></g>
+  </g>
+</svg>
