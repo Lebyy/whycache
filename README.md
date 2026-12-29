@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="WhyCache banner: compare two Turborepo runs and see which task invalidated the cache">
+  <img src="https://raw.githubusercontent.com/Lebyy/whycache/main/assets/banner.svg" width="100%" alt="WhyCache banner: compare two Turborepo runs and see which task invalidated the cache">
 </p>
 
 <h1 align="center">WhyCache</h1>
@@ -107,7 +107,7 @@ WhyCache requires Rust 1.85 or newer when building from source.
 ## ⚡ Quick start
 
 <p align="center">
-  <img src="assets/flow.svg" width="100%" alt="Workflow: save a baseline Turborepo summary, save a later miss summary, run WhyCache to compare evidence, and read a terminal, JSON, or Markdown report.">
+  <img src="https://raw.githubusercontent.com/Lebyy/whycache/main/assets/flow.svg" width="100%" alt="Workflow: save a baseline Turborepo summary, save a later miss summary, run WhyCache to compare evidence, and read a terminal, JSON, or Markdown report.">
 </p>
 
 ### Compare saved Turborepo runs
